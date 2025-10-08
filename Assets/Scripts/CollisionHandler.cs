@@ -4,13 +4,13 @@ using UnityEngine;
 [RequireComponent(typeof(BoxCollider))]
 public class CollisionHandler : MonoBehaviour
 {
-    private SphereCollider _boxCollider;
+    private BoxCollider _boxCollider;
 
     public event Action CollisionDetected;    
 
     private void Awake()
     {
-        _boxCollider = GetComponent<SphereCollider>();
+        _boxCollider = GetComponent<BoxCollider>();
 
         if (_boxCollider != null)
         {

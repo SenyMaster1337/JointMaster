@@ -23,14 +23,14 @@ public class ProjectileSpawner : MonoBehaviour
         Spawn();
     }
 
-    private void Spawn()
-    {
-        _tempProjectile = Instantiate(_projectile);
-    }
-
-    public void ChangePosition()
+    private void ChangePosition()
     {
         _tempProjectile.ResetParameters();
         _tempProjectile.transform.position = _spawnPoint.transform.position;
+    }
+
+    private void Spawn()
+    {
+        _tempProjectile = Instantiate(_projectile);
     }
 }
